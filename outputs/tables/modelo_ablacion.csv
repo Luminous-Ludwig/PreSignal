@@ -1,0 +1,7 @@
+condicion,modo,n_features,roc_auc,pr_auc,sensibilidad,especificidad
+sepsis,completo,29,0.428,0.201,0.176,0.723
+sepsis,sin_definitorias,28,0.428,0.201,0.176,0.723
+aki,completo,29,0.719,0.582,0.571,0.754
+aki,sin_definitorias,26,0.449,0.343,0.371,0.523
+t2dm,completo,29,0.509,0.353,0.457,0.646
+t2dm,sin_definitorias,27,0.521,0.377,0.514,0.585

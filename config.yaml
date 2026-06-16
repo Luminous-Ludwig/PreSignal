@@ -1,0 +1,67 @@
+# ============================================================================
+# Configuracion del pipeline PreSignal
+# ----------------------------------------------------------------------------
+# Todos los parametros del estudio se centralizan aqui para garantizar la
+# reproducibilidad. Editar este archivo NO requiere modificar el codigo.
+# ============================================================================
+
+paths:
+  # Rutas relativas a la raiz del paquete PreSignal/ (ver src/utils.py).
+  raw_dir: "data/raw/mimic-iv-clinical-database-demo-2.2"
+  processed_dir: "data/processed"
+  outputs_dir: "outputs"
+  figures_dir: "outputs/figures"
+  tables_dir: "outputs/tables"
+
+study:
+  # Ventana de observacion previa al diagnostico (en dias). Las senales que
+  # aparecen entre [ancla - lookback_days, ancla) se consideran pre-diagnosticas.
+  lookback_days: 365
+  # Numero minimo de pacientes que deben presentar una senal para incluirla
+  # en la tabla de hallazgos principal.
+  min_patients_per_signal: 2
+  # Numero de senales mejor clasificadas a mostrar por condicion en las figuras.
+  top_n_signals: 12
+  random_seed: 42
+
+# Definicion de las condiciones objetivo mediante codigos ICD-9 e ICD-10.
+# Los codigos se almacenan sin punto decimal (formato MIMIC). El emparejamiento
+# es por prefijo: cualquier codigo que comience con el prefijo indicado cuenta.
+conditions:
+  sepsis:
+    nombre_es: "Sepsis"
+    icd9_prefixes: ["99591", "99592", "78552", "038"]
+    icd10_prefixes: ["A40", "A41", "R6520", "R6521", "R652", "R6510", "R6511"]
+  aki:
+    nombre_es: "Lesion renal aguda (LRA)"
+    icd9_prefixes: ["5845", "5846", "5847", "5848", "5849"]
+    icd10_prefixes: ["N17"]
+  t2dm:
+    nombre_es: "Diabetes mellitus tipo 2"
+    icd9_prefixes:
+      ["25000", "25002", "25010", "25012", "25020", "25022", "25030", "25032",
+       "25040", "25042", "25050", "25052", "25060", "25062", "25070", "25072",
+       "25080", "25082", "25090", "25092"]
+    icd10_prefixes: ["E11"]
+
+# Configuracion del modelo predictivo (Etapa 5 - machine learning).
+ml:
+  enabled: true
+  n_splits: 5            # pliegues de la validacion cruzada estratificada
+  test_threshold: 0.5    # umbral de decision para sensibilidad/especificidad
+  top_features: 12       # numero de variables a mostrar en las graficas
+  # Conceptos que forman parte de la DEFINICION clinica de cada condicion.
+  # Se marcan en los reportes (posible circularidad) y pueden excluirse si
+  # exclude_defining = true, para evaluar el valor predictivo de las demas senales.
+  exclude_defining: false
+  defining_concepts:
+    sepsis: ["positive_blood_culture"]
+    aki: ["creatinine_high", "bun_high", "egfr_low"]
+    t2dm: ["hyperglycemia", "hba1c_high"]
+
+# Umbrales clinicos para mediciones OMR (registro medico ambulatorio).
+omr_thresholds:
+  systolic_high: 140    # mmHg  -> hipertension
+  diastolic_high: 90    # mmHg  -> hipertension
+  systolic_low: 90      # mmHg  -> hipotension
+  bmi_high: 30.0        # kg/m2 -> obesidad

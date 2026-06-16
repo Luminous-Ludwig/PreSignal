@@ -1,0 +1,26 @@
+rango,concept_id,senal,categoria,origen,clinicamente_relevante,n_pacientes,frecuencia_cohorte,frecuencia_obs,lead_mediana_dias,lead_media_dias,lead_max_dias,lead_p75_dias,n_pac_lead_ge7d,n_pac_lead_ge30d
+1,hyperglycemia,Hiperglucemia (glucosa elevada),Metabolico,lab,False,25,0.714,0.806,0.1,53.1,325.4,33.4,9,7
+2,creatinine_high,Creatinina elevada,Funcion renal,lab,True,23,0.657,0.742,0.2,50.7,325.4,41.5,9,8
+3,bun_high,Nitrogeno ureico (BUN) elevado,Funcion renal,lab,True,21,0.6,0.677,0.1,51.3,325.4,48.1,7,6
+4,anemia,Anemia (hemoglobina baja),Hematologia/Inflamacion,lab,True,20,0.571,0.645,0.1,66.3,325.4,53.6,6,6
+5,neutrophilia,Neutrofilia,Hematologia/Inflamacion,lab,False,20,0.571,0.645,0.1,46.6,325.4,26.1,7,5
+6,leukocytosis,Leucocitosis (leucocitos elevados),Hematologia/Inflamacion,lab,False,15,0.429,0.484,0.3,79.3,325.4,117.8,7,6
+7,lactate_high,Lactato elevado,Acido-base/Perfusion,lab,False,13,0.371,0.419,0.2,40.3,235.4,34.9,5,4
+8,inr_high,INR elevado (coagulopatia),Disfuncion organica,lab,False,12,0.343,0.387,0.1,23.9,129.4,16.4,4,3
+9,bicarbonate_low,Bicarbonato bajo (acidosis metabolica),Acido-base/Perfusion,lab,True,11,0.314,0.355,0.1,26.2,163.4,8.1,3,2
+10,thrombocytopenia,Trombocitopenia (plaquetas bajas),Hematologia/Inflamacion,lab,False,9,0.257,0.29,0.1,30.2,124.3,34.9,3,3
+11,transaminases_high,Transaminasas elevadas (AST/ALT),Disfuncion organica,lab,False,8,0.229,0.258,1.3,40.8,180.4,45.1,3,2
+12,hyperkalemia,Hiperpotasemia (potasio elevado),Funcion renal,lab,True,8,0.229,0.258,0.1,22.6,180.4,0.1,1,1
+13,hypertension,Presion arterial elevada (hipertension),Signos vitales,omr,True,7,0.2,0.226,273.9,229.4,360.6,312.3,7,6
+14,acidemia,Acidemia (pH bajo),Acido-base/Perfusion,lab,False,7,0.2,0.226,0.1,0.1,0.1,0.1,0,0
+15,hypoalbuminemia,Hipoalbuminemia (albumina baja),Disfuncion organica,lab,True,7,0.2,0.226,0.1,20.3,107.4,17.2,2,2
+16,obesity,Indice de masa corporal elevado (obesidad),Signos vitales,omr,False,6,0.171,0.194,52.7,89.3,303.9,111.4,4,4
+17,positive_blood_culture,Hemocultivo positivo,Microbiologia,micro,False,5,0.143,0.161,0.2,3.3,15.9,0.2,1,0
+18,anion_gap_high,Brecha anionica elevada,Acido-base/Perfusion,lab,True,5,0.143,0.161,0.1,3.8,18.7,0.2,1,0
+19,hypokalemia,Hipopotasemia (potasio bajo),Funcion renal,lab,True,5,0.143,0.161,0.1,26.5,97.9,34.4,2,2
+20,hba1c_high,Hemoglobina glicosilada (HbA1c) elevada,Metabolico,lab,False,3,0.086,0.097,278.1,209.6,350.5,314.3,2,2
+21,leukopenia,Leucopenia (leucocitos bajos),Hematologia/Inflamacion,lab,False,3,0.086,0.097,34.4,47.5,107.9,71.1,2,2
+22,positive_urine_culture,Urocultivo positivo,Microbiologia,micro,True,3,0.086,0.097,0.3,96.1,287.9,144.1,1,1
+23,bandemia,Bandemia (formas en banda elevadas),Hematologia/Inflamacion,lab,False,3,0.086,0.097,0.1,0.1,0.1,0.1,0,0
+24,positive_culture_other,Cultivo positivo (otro foco),Microbiologia,micro,False,2,0.057,0.065,208.4,208.4,325.3,266.9,2,2
+25,bilirubin_high,Bilirrubina total elevada,Disfuncion organica,lab,False,2,0.057,0.065,0.0,0.0,0.1,0.1,0,0

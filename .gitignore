@@ -1,0 +1,16 @@
+# Datos crudos del dataset (descargables con download_data.py)
+data/raw/
+# Artefactos intermedios (regenerables)
+data/processed/
+# Entornos y cache de Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Logs y temporales
+.streamlit_log.txt
+*.log
+
+# Las salidas (outputs/) SI se versionan para preservar el informe y las figuras.

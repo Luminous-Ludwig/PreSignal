@@ -1,0 +1,7 @@
+condicion,modelo,roc_auc,pr_auc,sensibilidad,especificidad,exactitud,VP,FP,VN,FN,n_splits
+sepsis,Regresion logistica,0.483,0.376,0.294,0.675,0.61,5,27,56,12,5
+sepsis,Gradient Boosting,0.428,0.201,0.176,0.723,0.63,3,23,60,14,5
+aki,Regresion logistica,0.637,0.529,0.4,0.8,0.66,14,13,52,21,5
+aki,Gradient Boosting,0.719,0.582,0.571,0.754,0.69,20,16,49,15,5
+t2dm,Regresion logistica,0.68,0.529,0.686,0.677,0.68,24,21,44,11,5
+t2dm,Gradient Boosting,0.509,0.353,0.457,0.646,0.58,16,23,42,19,5
